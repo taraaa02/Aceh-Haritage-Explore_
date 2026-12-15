@@ -1,0 +1,293 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.3175,
+     5.5536
+    ]
+   },
+   "properties": {
+    "id": "AHE-01",
+    "nama": "Masjid Raya Baiturrahman",
+    "kategori": "Masjid",
+    "kabkota": "Kota Banda Aceh",
+    "alamat": "Jl. Moh. Jam, Kampung Baru",
+    "latitude": 5.5536,
+    "longitude": 95.3175,
+    "deskripsi": "Masjid kebanggaan Aceh yang berdiri di pusat Kota Banda Aceh dan menjadi simbol identitas serta perjuangan rakyat Aceh.",
+    "tahun": "Dibangun 1612 (masa Sultan Iskandar Muda); dibangun kembali era kolonial",
+    "foto": "AHE-01.jpg",
+    "sumber": "OpenStreetMap (verifikasi manual) & Disbudpar Aceh — perlu dicek",
+    "status": "Koordinat perkiraan — perlu verifikasi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.3144,
+     5.5481
+    ]
+   },
+   "properties": {
+    "id": "AHE-02",
+    "nama": "Museum Tsunami Aceh",
+    "kategori": "Museum & Memorial",
+    "kabkota": "Kota Banda Aceh",
+    "alamat": "Jl. Sultan Iskandar Muda, Sukaramai",
+    "latitude": 5.5481,
+    "longitude": 95.3144,
+    "deskripsi": "Museum dan monumen peringatan bencana gempa dan tsunami 26 Desember 2004 beserta edukasi mitigasinya.",
+    "tahun": "Diresmikan 2009",
+    "foto": "AHE-02.jpg",
+    "sumber": "OpenStreetMap (verifikasi manual) & Disbudpar Aceh — perlu dicek",
+    "status": "Koordinat perkiraan — perlu verifikasi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.3224,
+     5.5527
+    ]
+   },
+   "properties": {
+    "id": "AHE-03",
+    "nama": "Gunongan",
+    "kategori": "Peninggalan Kerajaan",
+    "kabkota": "Kota Banda Aceh",
+    "alamat": "Kawasan Peuniti (alamat perlu verifikasi)",
+    "latitude": 5.5527,
+    "longitude": 95.3224,
+    "deskripsi": "Bangunan taman istana Kesultanan Aceh yang menurut tradisi dibangun untuk permaisuri Putroe Phang.",
+    "tahun": "Abad ke-17 (Kesultanan Aceh)",
+    "foto": "AHE-03.jpg",
+    "sumber": "OpenStreetMap (verifikasi manual) & Disbudpar Aceh — perlu dicek",
+    "status": "Koordinat perkiraan — perlu verifikasi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.3222,
+     5.5518
+    ]
+   },
+   "properties": {
+    "id": "AHE-04",
+    "nama": "Pinto Khop",
+    "kategori": "Peninggalan Kerajaan",
+    "kabkota": "Kota Banda Aceh",
+    "alamat": "Kawasan Peuniti (alamat perlu verifikasi)",
+    "latitude": 5.5518,
+    "longitude": 95.3222,
+    "deskripsi": "Gerbang kecil di kompleks Taman Putroe Phang, dahulu bagian dari lingkungan istana.",
+    "tahun": "Masa Kesultanan Aceh",
+    "foto": "AHE-04.jpg",
+    "sumber": "OpenStreetMap (verifikasi manual) & Disbudpar Aceh — perlu dicek",
+    "status": "Koordinat perkiraan — perlu verifikasi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.3235,
+     5.549
+    ]
+   },
+   "properties": {
+    "id": "AHE-05",
+    "nama": "Kerkhof Peutjoet",
+    "kategori": "Makam",
+    "kabkota": "Kota Banda Aceh",
+    "alamat": "Jl. Teuku Umar, Sukaramai (perlu verifikasi)",
+    "latitude": 5.549,
+    "longitude": 95.3235,
+    "deskripsi": "Pemakaman militer Belanda yang menjadi saksi Perang Aceh.",
+    "tahun": "Era kolonial Belanda",
+    "foto": "AHE-05.jpg",
+    "sumber": "OpenStreetMap (verifikasi manual) & Disbudpar Aceh — perlu dicek",
+    "status": "Koordinat perkiraan — perlu verifikasi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.3232,
+     5.5515
+    ]
+   },
+   "properties": {
+    "id": "AHE-06",
+    "nama": "Rumoh Aceh (Museum Aceh)",
+    "kategori": "Rumah Adat",
+    "kabkota": "Kota Banda Aceh",
+    "alamat": "Jl. Sultan Alaidin Mahmudsyah (perlu verifikasi)",
+    "latitude": 5.5515,
+    "longitude": 95.3232,
+    "deskripsi": "Rumoh Aceh adalah rumah panggung tradisional Aceh; replikanya berada di kompleks Museum Aceh.",
+    "tahun": "Replika rumah adat; museum sejak awal abad ke-20",
+    "foto": "AHE-06.jpg",
+    "sumber": "OpenStreetMap (verifikasi manual) & Disbudpar Aceh — perlu dicek",
+    "status": "Koordinat perkiraan — perlu verifikasi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.444,
+     5.607
+    ]
+   },
+   "properties": {
+    "id": "AHE-07",
+    "nama": "Benteng Indra Patra",
+    "kategori": "Benteng",
+    "kabkota": "Kabupaten Aceh Besar",
+    "alamat": "Ladong, Mesjid Raya (perlu verifikasi)",
+    "latitude": 5.607,
+    "longitude": 95.444,
+    "deskripsi": "Benteng pesisir di Aceh Besar yang dikaitkan dengan masa pra-Islam dan pertahanan Kesultanan Aceh.",
+    "tahun": "Periode perlu verifikasi",
+    "foto": "AHE-07.jpg",
+    "sumber": "OpenStreetMap (verifikasi manual) & Disbudpar Aceh — perlu dicek",
+    "status": "Koordinat perkiraan — perlu verifikasi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.3215,
+     5.55
+    ]
+   },
+   "properties": {
+    "id": "AHE-08",
+    "nama": "Makam Sultan Iskandar Muda (Kandang XII)",
+    "kategori": "Makam",
+    "kabkota": "Kota Banda Aceh",
+    "alamat": "Kawasan Kandang XII (perlu verifikasi)",
+    "latitude": 5.55,
+    "longitude": 95.3215,
+    "deskripsi": "Kompleks makam Sultan Iskandar Muda, penguasa Kesultanan Aceh pada masa kejayaannya.",
+    "tahun": "Sultan wafat 1636",
+    "foto": "AHE-08.jpg",
+    "sumber": "OpenStreetMap (verifikasi manual) & Disbudpar Aceh — perlu dicek",
+    "status": "Koordinat perkiraan — perlu verifikasi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     97.456,
+     5.2315
+    ]
+   },
+   "properties": {
+    "id": "AHE-09",
+    "nama": "Situs Kerajaan Samudra Pasai",
+    "kategori": "Peninggalan Kerajaan",
+    "kabkota": "Kabupaten Aceh Utara",
+    "alamat": "Kec. Samudera (perlu verifikasi)",
+    "latitude": 5.2315,
+    "longitude": 97.456,
+    "deskripsi": "Situs kerajaan Islam awal di Nusantara; kawasan ini memuat sejumlah makam dan peninggalan.",
+    "tahun": "Abad ke-13",
+    "foto": "AHE-09.jpg",
+    "sumber": "OpenStreetMap (verifikasi manual) & Disbudpar Aceh — perlu dicek",
+    "status": "Koordinat perkiraan — perlu verifikasi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     97.452,
+     5.229
+    ]
+   },
+   "properties": {
+    "id": "AHE-10",
+    "nama": "Makam Sultan Malikussaleh",
+    "kategori": "Makam",
+    "kabkota": "Kabupaten Aceh Utara",
+    "alamat": "Kec. Samudera (perlu verifikasi)",
+    "latitude": 5.229,
+    "longitude": 97.452,
+    "deskripsi": "Makam pendiri Kerajaan Samudra Pasai.",
+    "tahun": "Abad ke-13",
+    "foto": "AHE-10.jpg",
+    "sumber": "OpenStreetMap (verifikasi manual) & Disbudpar Aceh — perlu dicek",
+    "status": "Koordinat perkiraan — perlu verifikasi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.2992,
+     5.5702
+    ]
+   },
+   "properties": {
+    "id": "AHE-11",
+    "nama": "Masjid Baiturrahim Ulee Lheue",
+    "kategori": "Masjid",
+    "kabkota": "Kota Banda Aceh",
+    "alamat": "Ulee Lheue, Meuraxa (perlu verifikasi)",
+    "latitude": 5.5702,
+    "longitude": 95.2992,
+    "deskripsi": "Masjid di pesisir Ulee Lheue yang bangunannya tetap berdiri saat tsunami 2004.",
+    "tahun": "Perlu verifikasi",
+    "foto": "AHE-11.jpg",
+    "sumber": "OpenStreetMap (verifikasi manual) & Disbudpar Aceh — perlu dicek",
+    "status": "Koordinat perkiraan — perlu verifikasi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.295,
+     5.55
+    ]
+   },
+   "properties": {
+    "id": "AHE-12",
+    "nama": "PLTD Apung 1",
+    "kategori": "Museum & Memorial",
+    "kabkota": "Kota Banda Aceh",
+    "alamat": "Punge Blang Cut, Meuraxa (perlu verifikasi)",
+    "latitude": 5.55,
+    "longitude": 95.295,
+    "deskripsi": "Kapal pembangkit listrik seberat ribuan ton yang terseret tsunami ke daratan dan dijadikan monumen.",
+    "tahun": "Terbawa tsunami 2004",
+    "foto": "AHE-12.jpg",
+    "sumber": "OpenStreetMap (verifikasi manual) & Disbudpar Aceh — perlu dicek",
+    "status": "Koordinat perkiraan — perlu verifikasi"
+   }
+  }
+ ]
+}
